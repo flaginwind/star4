@@ -1,6 +1,5 @@
 <template>
   <div id="app">
-    <h1>Welcome to Mastermind Game</h1>
     <GameBoard />
   </div>
 </template>
