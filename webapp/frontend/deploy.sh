@@ -4,7 +4,7 @@
 
 set -e
 
-IMAGE_NAME="mastermind"
+IMAGE_NAME="flaginwind/mastermind64"
 IMAGE_TAG="latest"
 CONTAINER_NAME="mastermind-game"
 PORT="80"
@@ -19,8 +19,8 @@ BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
 # 1. Build Docker image
-echo -e "${BLUE}[1/3] Building Docker image...${NC}"
-docker build -t ${IMAGE_NAME}:${IMAGE_TAG} .
+echo -e "${BLUE}[1/3] Building Docker image for AMD64 platform...${NC}"
+docker build --platform linux/amd64 -t ${IMAGE_NAME}:${IMAGE_TAG} .
 echo -e "${GREEN}✓ Image built successfully${NC}"
 
 # 2. Stop and remove existing container (if any)
